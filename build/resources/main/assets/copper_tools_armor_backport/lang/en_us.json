@@ -1,0 +1,15 @@
+{
+  "item.copper_tools_armor_backport.copper_axe": "Copper Axe",
+  "item.copper_tools_armor_backport.copper_boots": "Copper Boots",
+  "item.copper_tools_armor_backport.copper_chestplate": "Copper Chestplate",
+  "item.copper_tools_armor_backport.copper_helmet": "Copper Helmet",
+  "item.copper_tools_armor_backport.copper_hoe": "Copper Hoe",
+  "item.copper_tools_armor_backport.copper_leggings": "Copper Leggings",
+  "item.copper_tools_armor_backport.copper_nugget": "Copper Nugget",
+  "item.copper_tools_armor_backport.copper_pickaxe": "Copper Pickaxe",
+  "item.copper_tools_armor_backport.copper_shovel": "Copper Shovel",
+  "item.copper_tools_armor_backport.copper_sword": "Copper Sword",
+  "itemGroup.copper_tools_armor_backport.copper_backport": "Copper Backport",
+  "advancements.copper_tools_armor_backport.root.title": "The Copper Backport",
+  "advancements.copper_tools_armor_backport.root.description": "Craft copper gear and tools in Minecraft 1.20.1."
+}

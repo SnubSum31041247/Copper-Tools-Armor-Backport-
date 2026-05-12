@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "copper_tools_armor_backport:copper"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "copper_tools_armor_backport:copper"
+      }
+    ]
+  }
+}

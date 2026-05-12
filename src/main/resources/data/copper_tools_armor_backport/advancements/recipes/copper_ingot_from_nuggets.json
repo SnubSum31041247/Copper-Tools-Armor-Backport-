@@ -1,0 +1,34 @@
+{
+  "parent": "copper_tools_armor_backport:root",
+  "criteria": {
+    "has_copper_nugget": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "copper_tools_armor_backport:copper_nugget"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "copper_tools_armor_backport:copper_ingot_from_nuggets"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_copper_nugget",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "copper_tools_armor_backport:copper_ingot_from_nuggets"
+    ]
+  }
+}

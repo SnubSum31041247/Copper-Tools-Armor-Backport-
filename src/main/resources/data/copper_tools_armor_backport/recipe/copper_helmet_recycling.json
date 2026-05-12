@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "copper_tools_armor_backport:copper_helmet"
+    }
+  ],
+  "result": {
+    "id": "copper_tools_armor_backport:copper_nugget",
+    "count": 5
+  }
+}
